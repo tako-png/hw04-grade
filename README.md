@@ -5,7 +5,7 @@
 |        |                      |Something went wrong                |
 |        |                      |Grade:No matching grade             |
 |        |                      |Result:No matching result           |
-|--------|----------------------|------------------------------------|
+|        |                      |                                    |
 |  47    |        F             |Score: 47                           |
 |        |                      |Unfortunately, you got F and Failed.|
 |        |                      |Grade:F                             |
