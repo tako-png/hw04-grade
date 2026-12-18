@@ -1,11 +1,8 @@
 # hw04-grade
 | Score  |Grade                 |What program prints                 |
 |--------|----------------------|------------------------------------|
-|  -1    | No matching grade    |Score: -1                           |
-|        |                      |Something went wrong                |
-|        |                      |Grade:No matching grade             |
-|        |                      |Result:No matching result           |
-|        |                      |                                    |
+|  -1    | No matching grade    |Score: -1 <br> Something went wrong <br> Grade:No matching grade <br> Result:No matching result |
+|        |                                                        |
 |  47    |        F             |Score: 47                           |
 |        |                      |Unfortunately, you got F and Failed.|
 |        |                      |Grade:F                             |
